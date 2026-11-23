@@ -5,10 +5,14 @@ import java.util.Scanner;
 public class Actividad15 {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
-        int a = input.nextInt();
-        int b = input.nextInt();
-        int c = input.nextInt();
-        int d = input.nextInt();
-        System.out.println("Total: " + (a + b + c + d));
+        int suma = 0;
+        //TODO: Sustituye las cuatro lecturas repetidas por un for que lea los 4 números con una única llamada 
+        //a nextInt() dentro del bucle y los acumule. Imprime Total: <total>.
+        for (int x = 0; x <4; x++) {
+        	suma += input.nextInt();
+        }
+        System.out.println("Total: " + (suma));
+        
+        
     }
 }
